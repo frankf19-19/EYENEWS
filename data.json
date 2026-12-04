@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 20:48 UTC",
+  "updated": "2026-12-04 10:28 UTC",
   "source": "PubMed(NCBI)+ Europe PMC;不限年份(相關性/高被引跨年代);中文為免費自動翻譯",
   "items": {
     "myopia": [
@@ -1494,7 +1494,7 @@
         "zh_sum": ""
       },
       {
-        "title": "Amoebostatic Effect of Anti-Acanthamoeba Recombinant Monoclonal Antibodies and Their Impact on Cell-Cycle Progression.",
+        "title": "Amoebostatic effect of anti-Acanthamoeba recombinant monoclonal antibodies and their impact on cell-cycle progression.",
         "journal": "Acta Trop",
         "date": "2026",
         "pmid": "43103647",
@@ -2888,6 +2888,42 @@
     ],
     "lens": [
       {
+        "title": "Diagnostic performances of texture features in detecting diabetic patients with and without retinopathy using optical coherence tomography angiography: A pilot study.",
+        "journal": "Photodiagnosis Photodyn Ther",
+        "date": "2026",
+        "pmid": "43132299",
+        "summary": "OCTA-derived entropy showed potential for distinguishing diabetic eyes from healthy controls, although discrimination between mild NPDR and NDR was moderate. Combining entropy with VD yielded higher AUROCs for comparisons with healthy controls but provided no apparent additional value for distinguishing mild NPDR from NDR. …",
+        "abstract": "PURPOSE: To evaluate the diagnostic performance of optical coherence tomography angiography (OCTA) texture features, alone and in combination with vessel density (VD), for distinguishing healthy eyes from diabetic eyes without retinopathy (NDR) and eyes with mild non-proliferative diabetic retinopathy (NPDR). METHODS: This pilot study included 66 eyes from 66 participants: 26 healthy eyes, 20 NDR eyes, and 20 eyes with mild NPDR. Fovea-centered 3 × 3 mm OCTA images were analyzed across six vascular plexuses: the nerve fiber layer vascular plexus (NFLVP), superficial vascular plexus (SVP), intermediate capillary plexus (ICP), deep capillary plexus (DCP), superficial vascular complex (SVC), and deep vascular complex (DVC). Five gray level co-occurrence matrix-based texture features, including contrast, correlation, entropy, energy, and homogeneity, were extracted from four quadrants of eac",
+        "country": "中國",
+        "ptype": "",
+        "zh": "",
+        "zh_sum": ""
+      },
+      {
+        "title": "LAP1 loss-of-function mutations drive premature neuronal differentiation and microcephaly in human brain organoids.",
+        "journal": "Stem Cell Reports",
+        "date": "2026",
+        "pmid": "43132039",
+        "summary": "LAP1 is a nuclear membrane protein encoded by TOR1AIP1. Mutations in TOR1AIP1 causing complete loss of both functional LAP1 isoforms underlie a severe early-onset multisystem disorder that includes abnormal brain development. …",
+        "abstract": "LAP1 is a nuclear membrane protein encoded by TOR1AIP1. Mutations in TOR1AIP1 causing complete loss of both functional LAP1 isoforms underlie a severe early-onset multisystem disorder that includes abnormal brain development. To define the mechanisms linking LAP1 deficiency to neurodevelopmental pathology, we used human pluripotent stem cell-derived neurons and cerebral organoids carrying TOR1AIP1 mutations, alongside isogenic controls. Our analyses revealed that LAP1 loss-of-function induces premature neuronal differentiation, with transcriptomic profiling confirming accelerated neurogenic trajectories and upregulation of neuronal lineage programs. Mutant organoids also exhibited reduced size, recapitulating the microcephaly phenotype observed in patients. At the molecular level, LAP1 loss-of-function affected processes critical for progenitor cell fate and cortical development, particu",
+        "country": "以色列",
+        "ptype": "",
+        "zh": "",
+        "zh_sum": ""
+      },
+      {
+        "title": "Microglial MEF2C Downregulation Exacerbates NF-κB-Mediated Retinal Inflammation and RGC Injury in Myopia.",
+        "journal": "Neurosci Bull",
+        "date": "2026",
+        "pmid": "43130956",
+        "summary": "High myopia emerges as an optic neuropathy involving retinal ganglion cell (RGC) damage. However, how axial elongation triggers RGC injury remains unclear. Using a form-deprivation myopia (FDM) guinea pig model, we performed single-cell RNA sequencing, immunofluorescence, quantitative polymerase chain reaction (PCR), Western blotting, mic …",
+        "abstract": "High myopia emerges as an optic neuropathy involving retinal ganglion cell (RGC) damage. However, how axial elongation triggers RGC injury remains unclear. Using a form-deprivation myopia (FDM) guinea pig model, we performed single-cell RNA sequencing, immunofluorescence, quantitative polymerase chain reaction (PCR), Western blotting, microglia‑specific Mef2c knockdown, photopic negative response (PhNR), and optical coherence tomography to assess RGC loss, microglial activation, and the myocyte enhancer factor 2C (MEF2C)/nuclear factor κB (NF‑κB) signaling pathway. FDM induced myopia, region-specific RGC loss (20%-25%), microglial activation, and selective MEF2C downregulation in microglia. Single-cell transcriptomics revealed a proinflammatory and cytoskeleton-remodeled microglial state. Mechanistically, MEF2C downregulation reduced p21 and retinoblastoma protein, thereby increasing NF‑",
+        "country": "中國",
+        "ptype": "",
+        "zh": "",
+        "zh_sum": ""
+      },
+      {
         "title": "Global, regional, and national type 1 diabetes burden: a systematic analysis of the Global Burden of Disease Study 2023.",
         "journal": "Lancet Prim Care",
         "date": "2026",
@@ -3392,54 +3428,6 @@
         "zh_sum": ""
       },
       {
-        "title": "Subjective Peripheral Refraction Using a Gabor-Based Duochrome Test in Young Adults: An Exploratory Study.",
-        "journal": "Life (Basel)",
-        "date": "2026",
-        "pmid": "43090648",
-        "summary": "Peripheral duochrome endpoints were available for most planned measurements. Refractive-group differences were exploratory and did not establish a selective superior-retinal effect. Repeatability, agreement with objective peripheral refraction, and visual benefit require evaluation before clinical application.",
-        "abstract": "BACKGROUND/OBJECTIVES: Subjective methods may complement objective measurements when investigating peripheral optical correction. This exploratory study assessed whether a Gabor-based duochrome test could yield spherical endpoints at multiple retinal loci and examined their association with central refractive status. METHODS: Thirty-five young adults viewed simultaneously presented red and green Gabor stimuli at 12.4° eccentricity in the left eye while wearing full central distance correction. The spherical addition producing equal perceived clarity was recorded at seven retinal loci. Groups were defined by central spherical equivalent refraction (SE): lower myopia, SE < -5.00 D (n = 22); higher myopia, SE ≥ -5.00 D (n = 13). Group comparisons and correlations used multiplicity adjustment and sensitivity analyses. RESULTS: Endpoints were available for 234/245 planned participant-locus me",
-        "country": "韓國",
-        "ptype": "",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
-        "title": "Myopia Management 2.0: Experts' Opinions on Unmet Needs and Future Directions for Eyecare Professionals and Public Health Agencies.",
-        "journal": "Healthcare (Basel)",
-        "date": "2026",
-        "pmid": "43089258",
-        "summary": "Myopia is now classified as a disease given that it may lead to significant complications such as retinal detachment, choroidal neovascularization, macular degeneration, posterior polar cataract, and glaucoma. …",
-        "abstract": "Myopia is now classified as a disease given that it may lead to significant complications such as retinal detachment, choroidal neovascularization, macular degeneration, posterior polar cataract, and glaucoma. Current interventions, which include pharmacological treatments and optical devices, are considered effective; however, they have limitations and unmet needs that require further research. This text presents the consensus reached by a group of international experts, including clinicians and researchers, to identify issues that remain to be resolved, as well as potential solutions that will help define myopia management 2.0. To be more precise, current interventions appear to reach a state of stabilization after the first year, demonstrating an incapacity to optimally manage the progression of myopia. In the absence of such optimized treatments, a multitude of issues need to be addr",
-        "country": "加拿大",
-        "ptype": "文獻回顧",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
-        "title": "Choriocapillaris Thinning in Myopic Macular Degeneration Revealed by Swept-Source Optical Coherence Tomography C-Scan Imaging.",
-        "journal": "Bioengineering (Basel)",
-        "date": "2026",
-        "pmid": "43088033",
-        "summary": "Background: The choriocapillaris (CC), which supplies the outer retina, may be involved in myopic macular degeneration (MMD); however, quantitative in vivo assessment remains challenging. …",
-        "abstract": "Background: The choriocapillaris (CC), which supplies the outer retina, may be involved in myopic macular degeneration (MMD); however, quantitative in vivo assessment remains challenging. This study aimed to quantify CC thickness (CCT) with swept-source optical coherence tomography (SS-OCT) C-scan imaging and to characterize its changes in MMD. Methods: This study grouped participants into control (CN), simple high myopia (SHM), and pathological myopia (PM) groups. Each group included 30 eyes. Swept-source optical coherence tomography was used to obtain 3 × 3 mm volumetric scans. The choriocapillaris was segmented from the en-face (C-scan) images to determine its thickness and its coefficient of variation. The choroidal thickness (CT), luminal volume, stromal volume, and choroidal vascularity index were quantified from the volumetric data. Results: Reproducibility was excellent (intra- a",
-        "country": "中國",
-        "ptype": "",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
-        "title": "Global Prevalence of Presbyopia and Vision Impairment from Uncorrected Presbyopia: Systematic Review, Meta-analysis, and Modelling.",
-        "journal": "Ophthalmology",
-        "date": "2018",
-        "pmid": "29753495",
-        "summary": "There is a significant burden of VI from uncorrected presbyopia, with the greatest burden in rural areas of low-resource countries.",
-        "abstract": "TOPIC: Presbyopia prevalence and spectacle-correction coverage were estimated by systematic review and meta-analysis of epidemiologic evidence, then modeled to expand to country, region, and global estimates. CLINICAL RELEVANCE: Understanding presbyopia epidemiologic factors and correction coverage is critical to overcoming the burden of vision impairment (VI) from uncorrected presbyopia. METHODS: We performed systematic reviews of presbyopia prevalence and spectacle-correction coverage. Accepted presbyopia prevalence data were gathered into 5-year age groups from 0 to 90 years or older and meta-analyzed within World Health Organization global burden of disease regions. We developed a model based on amplitude of accommodation adjusted for myopia rates to match the regionally meta-analyzed presbyopia prevalence. Presbyopia spectacle-correction coverage was analyzed against country-level v",
-        "country": "澳洲",
-        "ptype": "統合分析",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
         "title": "When to use the Bonferroni correction.",
         "journal": "Ophthalmic Physiol Opt",
         "date": "2014",
@@ -3460,6 +3448,18 @@
         "abstract": "Presbyopia is a global problem affecting over a billion people worldwide. The prevalence of unmanaged presbyopia is as high as 50% of those over 50 years of age in developing world populations, due to a lack of awareness and accessibility to affordable treatment, and is even as high as 34% in developed countries. Definitions of presbyopia are inconsistent and varied, so we propose a redefinition that states \"presbyopia occurs when the physiologically normal age-related reduction in the eye's focusing range reaches a point, when optimally corrected for distance vision, that the clarity of vision at near is insufficient to satisfy an individual's requirements\". Strategies for correcting presbyopia include separate optical devices located in front of the visual system (reading glasses) or a change in the direction of gaze to view through optical zones of different optical powers (bifocal, t",
         "country": "英國",
         "ptype": "文獻回顧",
+        "zh": "",
+        "zh_sum": ""
+      },
+      {
+        "title": "Global Prevalence of Presbyopia and Vision Impairment from Uncorrected Presbyopia: Systematic Review, Meta-analysis, and Modelling.",
+        "journal": "Ophthalmology",
+        "date": "2018",
+        "pmid": "29753495",
+        "summary": "There is a significant burden of VI from uncorrected presbyopia, with the greatest burden in rural areas of low-resource countries.",
+        "abstract": "TOPIC: Presbyopia prevalence and spectacle-correction coverage were estimated by systematic review and meta-analysis of epidemiologic evidence, then modeled to expand to country, region, and global estimates. CLINICAL RELEVANCE: Understanding presbyopia epidemiologic factors and correction coverage is critical to overcoming the burden of vision impairment (VI) from uncorrected presbyopia. METHODS: We performed systematic reviews of presbyopia prevalence and spectacle-correction coverage. Accepted presbyopia prevalence data were gathered into 5-year age groups from 0 to 90 years or older and meta-analyzed within World Health Organization global burden of disease regions. We developed a model based on amplitude of accommodation adjusted for myopia rates to match the regionally meta-analyzed presbyopia prevalence. Presbyopia spectacle-correction coverage was analyzed against country-level v",
+        "country": "澳洲",
+        "ptype": "統合分析",
         "zh": "",
         "zh_sum": ""
       },
@@ -4000,7 +4000,7 @@
         "abstract": "PURPOSE: Shared care schemes have become popular in glaucoma management in the UK over the past 20 years. Published audits of decision making processes by non-ophthalmologists working in such schemes are however rare. Our aim was to audit the appropriateness of optometrists' decision-making when working in an in-house shared care glaucoma scheme. METHODS: A single masked comparison study utilising retrospective consensus decisions by two ophthalmologists compared with 'live' optometrist decisions from three optometrists who reviewed patients with glaucoma, suspect glaucoma and ocular hypertension. RESULTS: Comparisons were made on management decisions on 140 consecutive eligible patients. There were high degrees of agreement (>88%) in terms of visual field interpretation, medical and surgical management decisions, timing of next appointment and ordering of visual field tests. Accuracy of",
         "country": "英國",
         "ptype": "",
-        "zh": "慢性青光眼的決策－共享護理服務中的驗光師與眼科醫師。",
+        "zh": "慢性青光眼的決策—共享護理服務中的驗光師與眼科醫師。",
         "zh_sum": ""
       },
       {
@@ -4329,6 +4329,30 @@
       }
     ],
     "refractive": [
+      {
+        "title": "Centration and cyclotorsion control in femtosecond laser-based keratorefractive lenticule extraction: a narrative review.",
+        "journal": "Photodiagnosis Photodyn Ther",
+        "date": "2026",
+        "pmid": "43132298",
+        "summary": "Selected newer KLEx workflows have demonstrated smaller treatment decentration and improved astigmatic-axis accuracy, alongside potential procedural advantages. However, their independent effects on visual acuity, refractive outcomes, safety, and patient-reported outcomes remain uncertain. …",
+        "abstract": "BACKGROUND: Femtosecond laser-based keratorefractive lenticule extraction (KLEx) has evolved from conventional small-incision lenticule extraction (SMILE) toward integrated systems incorporating computer-assisted centration, diagnostic-image registration, cyclotorsion compensation, and post-docking alignment refinement. Because ocular reference points do not necessarily coincide, accurate KLEx requires appropriate selection and preservation of the intended optical reference throughout surgery. METHODS: We conducted a structured narrative review of PubMed/MEDLINE, Web of Science, and Scopus literature published from January 2010 through September 2026, supplemented by targeted platform-specific searches and backward citation tracking. After deduplication, 181 unique records were screened and 94 were retained for evidence assessment. Manufacturer sources were used only to clarify technical",
+        "country": "韓國",
+        "ptype": "文獻回顧",
+        "zh": "",
+        "zh_sum": ""
+      },
+      {
+        "title": "TFOS Ambassador Summit: Unmet needs and future scientific and clinical solutions for ocular surface diseases in Latin America.",
+        "journal": "Am J Ophthalmol",
+        "date": "2026",
+        "pmid": "43132254",
+        "summary": "Across Latin America, ocular surface disease (OSD), particularly dry eye disease, is an increasingly important public health concern driven by population aging, expanding digital device use, environmental exposures, chronic systemic diseases, and socioeconomic disparities. …",
+        "abstract": "Across Latin America, ocular surface disease (OSD), particularly dry eye disease, is an increasingly important public health concern driven by population aging, expanding digital device use, environmental exposures, chronic systemic diseases, and socioeconomic disparities. The region's diverse geography, including high-altitude environments, tropical and arid climates, urban pollution, intense ultraviolet radiation, and variable humidity, creates unique risk factors that influence the prevalence and severity of OSDs. Rapid urbanization and lifestyle changes have further contributed to increasing rates of dry eye disease, meibomian gland dysfunction, allergic ocular disease, and other chronic inflammatory ocular surface conditions. Despite advances in understanding OSD pathophysiology and management, substantial unmet needs remain, including limited epidemiologic data, unequal access to s",
+        "country": "巴西",
+        "ptype": "",
+        "zh": "",
+        "zh_sum": ""
+      },
       {
         "title": "A school-based RCT of social-emotional learning on child emotion regulation and internalizing symptoms: considering implementation effects via complier average causal effect estimation and its real-world challenges.",
         "journal": "R Soc Open Sci",
@@ -4841,30 +4865,6 @@
         "summary": "PURPOSE OF REVIEW: Refractive surprise remains an important complication of cataract surgery despite advances in preoperative measurements, surgical technique, and intraocular lens (IOL) design. …",
         "abstract": "PURPOSE OF REVIEW: Refractive surprise remains an important complication of cataract surgery despite advances in preoperative measurements, surgical technique, and intraocular lens (IOL) design. This review examines the contributors to refractive surprise and the role of IOL exchange, including indications, alternatives, surgical considerations, and outcomes. RECENT FINDINGS: Even though cataract surgery generally achieves excellent outcomes, postoperative refractive surprise still occurs. Contributing factors to refractive error include ocular surface disease, extreme axial length values, prior corneal refractive surgery, limitations in intraocular lens (IOL) power calculation, and postoperative IOL position or rotation. Identifying the underlying cause of refractive surprise is important, as alternatives to IOL exchange such as corneal refractive surgery, supplementary (piggyback) IOL,",
         "country": "美國",
-        "ptype": "",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
-        "title": "Opioid-sparing Pain Management for Pediatric Alveolar Bone Grafting: Efficacy of the Bupivacaine-soaked Absorbable Sponge.",
-        "journal": "Plast Reconstr Surg Glob Open",
-        "date": "2026",
-        "pmid": "43022821",
-        "summary": "The application of bupivacaine-soaked absorbable sponge at the iliac crest donor site is a simple, inexpensive, and effective method for enhancing immediate postoperative pain management in pediatric patients undergoing alveolar bone grafting compared with subcutaneous local anesthetic alone.",
-        "abstract": "BACKGROUND: The iliac crest is the gold-standard donor site for alveolar bone grafting, yet donor-site pain often leads to increased opioid use and prolonged hospital stays. This study evaluates whether the adjunctive use of bupivacaine-soaked absorbable sponge in addition to subcutaneous local anesthesia infiltration provides improved postoperative pain management compared with local anesthetic alone. METHODS: Medical records of consecutive patients who underwent alveolar bone grafting between January 2023 and September 2024 were retrospectively reviewed. Patients were grouped based on whether they received bupivacaine-soaked absorbable sponge with local anesthetic (sponge group, N = 28) or subcutaneous local anesthetic alone (no-sponge group, N = 38). The primary outcome measure was postoperative opioid consumption. Secondary outcomes included nonopioid analgesic use, hospital length o",
-        "country": "加拿大",
-        "ptype": "",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
-        "title": "A Clinical Classification and Decision Tree for Pontic Site Management in Resin Bonded Fixed Dental Prostheses.",
-        "journal": "Int J Esthet Dent",
-        "date": "2026",
-        "pmid": "43021702",
-        "summary": "The management of pontic sites plays a pivotal role in achieving long-term esthetics and functional success in resin-bonded fixed dental prostheses (RBFDPs), particularly in the anterior region where smile harmony and facial balance are of paramount importance. …",
-        "abstract": "The management of pontic sites plays a pivotal role in achieving long-term esthetics and functional success in resin-bonded fixed dental prostheses (RBFDPs), particularly in the anterior region where smile harmony and facial balance are of paramount importance. While RBFDPs represent a minimally invasive and highly reliable treatment option for single edentulous sites, soft tissue irregularities and volumetric deficiencies at the pontic site may compromise the final prosthetic outcome. The present article introduces a structured clinical classification and a corresponding decision tree designed to support pontic site management in cantilever resin-bonded fixed dental prostheses (CRBFDPs). The proposed framework is based on two readily assessable diagnostic parameters: defect morphology and defect extent. By combining these variables, pontic site deficiencies can be categorized into clini",
-        "country": "",
         "ptype": "",
         "zh": "",
         "zh_sum": ""
@@ -5772,6 +5772,30 @@
     ],
     "cataract": [
       {
+        "title": "The Hoffer QC Formula: a New Improvement in Accuracy for Post-Radial Keratotomy Eyes.",
+        "journal": "Am J Ophthalmol",
+        "date": "2026",
+        "pmid": "43132251",
+        "summary": "THE HOFFER QC FORMULA, FREELY AVAILABLE AT: https://HofferQST.com/ (specified only for RK Eyes on the website), should be considered a first-line option for IOL power calculation in post-RK eyes when standard biometry is used. Among dedicated post-RK formulas, the Barrett True-K and Cooke K6 are recommended. …",
+        "abstract": "PURPOSE: To evaluate the accuracy of modern intraocular lens (IOL) power formulas in post-radial keratotomy (RK) eyes and to assess the ranking of an optimized new 2 biometry-variable Hoffer Q formula (the Hoffer QC). DESIGN: Retrospective interventional cohort study. SUBJECTS: Of 1,995 post-RK eyes that had cataract surgery in the US, extracted from the Veracity database (Carl Zeiss Meditec AG), 389 eyes of 389 patients were included following rigorous exclusion criteria (one eye per patient, CDVA at least 20/30 and 6 weeks postoperative). METHODS: Ten standard IOL formulas: Barrett Universal II, Haigis, Hoffer Q, Holladay 1, Holladay 2, Kane, RBF 3.0, SRK/T, T2, and VRF, along with 5 post-RK-specific formulas (Barrett True-K, Cooke K6, EVO 2.0, Hoffer QC, and PEARL-DGS) were evaluated. The Hoffer QC formula was developed using a separate post-RK training cohort by: 1) adjusting the ker",
+        "country": "",
+        "ptype": "",
+        "zh": "",
+        "zh_sum": ""
+      },
+      {
+        "title": "Do Anticoagulants Increase Hemorrhagic Risk in Cataract Surgery? A Systematic Review and Meta-Analysis.",
+        "journal": "Am J Ophthalmol",
+        "date": "2026",
+        "pmid": "43132249",
+        "summary": "Continuation of systemic anticoagulant therapy during cataract surgery appears to be safe and does not compromise visual outcomes or increase clinically significant ocular bleeding, though the certainty of evidence is low. …",
+        "abstract": "TOPIC: To compare visual outcomes and perioperative ocular complications in patients undergoing cataract surgery who continued versus withheld systemic anticoagulant therapy. CLINICAL RELEVANCE: Perioperative anticoagulation management is an important consideration in cataract surgery, balancing ocular bleeding risks against potential thromboembolic complications. METHODS: Our systematic review and meta-analysis was conducted following PRISMA guidelines and registered with PROSPERO (CRD420251243152). We searched PubMed, Scopus, Embase, Web of Science, and Google Scholar from inception to September 2025. Studies investigating outcomes in patients receiving vitamin K antagonists or direct oral anticoagulants and undergoing cataract surgery including randomized controlled trials, retrospective and prospective studies were considered eligible. Outcomes were postoperative best-corrected visua",
+        "country": "",
+        "ptype": "文獻回顧",
+        "zh": "",
+        "zh_sum": ""
+      },
+      {
         "title": "Topical Rho kinase inhibitors as a perioperative adjunct in fuchs endothelial corneal dystrophy: a systematic review and meta-analysis.",
         "journal": "BMC Ophthalmol",
         "date": "2026",
@@ -6288,30 +6312,6 @@
         "zh_sum": ""
       },
       {
-        "title": "Comparison of 12-Month Visual Outcomes and Patient-Reported Measures between the BVI Isopure Enhanced Monofocal IOL and the AcrySof IQ Monofocal IOL.",
-        "journal": "Korean J Ophthalmol",
-        "date": "2026",
-        "pmid": "43036248",
-        "summary": "BVI Isopure showed lower patient-reported spectacle dependence at selected distances and time points, whereas AcrySof IQ showed higher mesopic contrast sensitivity without glare at several spatial frequencies. Defocus curves also showed a numerical tendency toward better intermediate performance with BVI Isopure. …",
-        "abstract": "PURPOSE: To compare 12-month visual, refractive, and patient-reported outcomes between the BVI Isopure enhanced monofocal intraocular lens (IOL) and the AcrySof IQ monofocal IOL after cataract surgery. METHODS: This retrospective comparative study included 40 eyes implanted with either BVI Isopure or AcrySof IQ. Outcomes at 1 and 12 months included visual acuity, refractive outcomes, distance-corrected defocus curves, dysphotopsia, spectacle dependence, and patient satisfaction; contrast sensitivity was evaluated at 1 month only. Continuous eye-level outcomes were primarily analyzed using linear mixed-effects models accounting for inter-eye correlation, whereas defocus curves were presented descriptively and patient-reported outcomes were analyzed at the patient level. RESULTS: Sixteen BVI Isopure eyes and 24 AcrySof IQ eyes were analyzed. Defocus curves showed a numerical tendency towar",
-        "country": "韓國",
-        "ptype": "",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
-        "title": "Comparative visual outcomes of extended depth-of-focus intraocular lenses after cataract surgery: a Bayesian network meta-analysis.",
-        "journal": "BMC Ophthalmol",
-        "date": "2026",
-        "pmid": "43035672",
-        "summary": "This exploratory Bayesian network meta-analysis identified numerical trends among currently studied EDOF IOLs, but the available evidence does not establish the comparative superiority of any lens. …",
-        "abstract": "BACKGROUND: Extended depth-of-focus (EDOF) intraocular lenses (IOLs) are designed to enhance functional vision across distances while reducing dysphotopsia after cataract surgery. However, direct comparative evidence among different EDOF optical designs remains limited. METHODS: A systematic review and Bayesian network meta-analysis of randomized controlled trials was conducted. Embase, Ovid-Medline, and the Cochrane Central Register of Controlled Trials were searched from inception to February 24, 2024. Risk of bias was assessed using the Cochrane Risk of Bias 2.0 tool. Mean differences (MDs) with 95% credible intervals (CrIs) were estimated using a Bayesian random-effects model. Outcomes included visual acuity and patient-reported visual disturbances. RESULTS: Five randomized controlled trials involving 524 participants (1048 eyes) were included. For uncorrected distance visual acuity,",
-        "country": "台灣",
-        "ptype": "系統性回顧",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
         "title": "Phacovitrectomy.",
         "journal": "Dev Ophthalmol",
         "date": "2014",
@@ -6404,18 +6404,6 @@
         "abstract": "BACKGROUND: The Cypass Microstent (Transcend Medical, Menlo Park, CA, USA) is a biocompatible polyamide implant that is implanted in the suprachoroidal space and improves the flow of the aqueous humour via the uveoscleral pathway. MATERIAL AND METHODS: In a retrospective clinical study 162 patients (220 eyes) with an average age of 71.8 (±14.2) years with a mild to moderate glaucoma were treated with a Cypass implant. In the study three groups of patients (group 1, group 2 and group 3) were formed. Group 1 included patients with pseudophakia who received a Cypass implant, group 2 consisted of patients with a Cypass implant combined with phacoemulsification and implantation of an intraocular lens (Phako/HKL) and group 3 included patients who had had multiple eye surgeries before the Cypass implantation. The follow-up period of the study was 1 year. RESULTS: The mean preoperative intraocul",
         "country": "",
         "ptype": "",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
-        "title": "Intraocular Lens Power Calculation in Eyes After Laser In Situ Keratomileusis or Photorefractive Keratectomy for Myopia.",
-        "journal": "Asia Pac J Ophthalmol (Phila)",
-        "date": "2017",
-        "pmid": "28780776",
-        "summary": "Intraocular power calculation is challenging for patients who have previously undergone corneal refractive surgery. The sources of prediction errors for these eyes are well known; however, the numerous formulas and methods available for calculating intraocular lens power in these cases are eloquent testimony to the absence of a definitive …",
-        "abstract": "Intraocular power calculation is challenging for patients who have previously undergone corneal refractive surgery. The sources of prediction errors for these eyes are well known; however, the numerous formulas and methods available for calculating intraocular lens power in these cases are eloquent testimony to the absence of a definitive solution. This review discusses some of the available methods for improving the accuracy for predicting the refractive outcome for these patients. It focuses mainly on the methods available on the American Society of Cataract and Refractive Surgery (ASCRS) online calculator and provides some practical guidelines for cataract surgeons who encounter these challenging cases.",
-        "country": "美國",
-        "ptype": "文獻回顧",
         "zh": "",
         "zh_sum": ""
       },
@@ -6732,6 +6720,18 @@
         "zh_sum": ""
       },
       {
+        "title": "A novel capsulorhexis technique in white cataract surgery.",
+        "journal": "Semin Ophthalmol",
+        "date": "2015",
+        "pmid": "24409937",
+        "summary": "Capsulorhexis with described technique is safe in white cataracts. This technique may be an alternative in capsulorhexis to the other method, which is made using OVD and forceps.",
+        "abstract": "PURPOSE: To investigate the efficacy and safety of novel capsulorhexis technique in white cataract surgery using the irrigation-aspiration system of a phaco device. MATERIALS AND METHODS: 53 eyes of 50 patients were included in the study. Patients were randomly divided into two groups. To 27 eyes of 27 patients in Group 1, continuous curvilinear capsulorhexis (CCC) was made using an irrigation-aspiration system by a phaco machine. To 26 eyes of 23 patients in Group 2, CCC was made using an ocular visco-elastic device (OVD) and utrata forceps. Surgical results were compared between two groups. RESULTS: No difference in outcome endothelial cell count or central corneal thickness was noted between the two groups. CCC-2 has been completed totally in Group 1 but only 22 eyes in the other group. CONCLUSIONS: Capsulorhexis with described technique is safe in white cataracts. This technique may ",
+        "country": "土耳其",
+        "ptype": "隨機對照試驗(RCT)",
+        "zh": "",
+        "zh_sum": ""
+      },
+      {
         "title": "Cost-effectiveness.",
         "journal": "Ophthalmology",
         "date": "2008",
@@ -6752,7 +6752,7 @@
         "abstract": "PURPOSE OF REVIEW: Recent advances in cataract surgical techniques are described, focusing on the evolution towards less traumatic surgery. RECENT FINDINGS: Smaller incisions, split infusion, astigmatic management, and techniques of managing floppy iris syndrome are significant changes in the cataract surgical technique within the last 12-24 months. SUMMARY: Surgeons need to learn the new techniques and instrumentation as cataract surgery moves towards less invasive surgery, with smaller incisions, more precise refractive outcomes, and fewer complications.",
         "country": "美國",
         "ptype": "文獻回顧",
-        "zh": "超音波乳化手術技術。",
+        "zh": "超声乳化手术技术。",
         "zh_sum": ""
       },
       {
@@ -6764,7 +6764,7 @@
         "abstract": "PURPOSE: To compare the incidence of intraoperative and early postoperative complications (IEPC), visual outcomes, and change in intraocular pressure (IOP) between eyes with and without pseudoexfoliation syndrome (PEX) having cataract extraction by phacoemulsification. MATERIAL AND METHOD: 800 eyes with PEX and 1,600 eyes without PEX having cataract extraction by phacoemulsification were included in this retrospective study. Evaluated parameters were incidence of IEPC, visual outcomes and change in IOP. chi2 and Student's t test were used for statistical analysis. RESULTS: There were no significant differences in the incidence of IEPC and visual acuity gain between the two groups (p > 0.05). Rise in IOP in the early postoperative period was significantly higher in the PEX group (p < 0.02). CONCLUSION: Patients with PEX who have phacoemulsification can achieve results similar to patients ",
         "country": "土耳其",
         "ptype": "比較性研究",
-        "zh": "假性剝離綜合症中的超音波乳化術。",
+        "zh": "假性剥脱综合征中的超声乳化术。",
         "zh_sum": ""
       },
       {
@@ -6776,7 +6776,7 @@
         "abstract": "PURPOSE: To report our experience of using Aqualase technology for cataract extraction. METHODS: In total, 33 patients (20 females; mean age 71.4 years) underwent cataract surgery using Aqualase through a 3.2-mm corneal incision. Grade of nucleus, nuclear removal technique, and intraoperative complications were noted. Clinical parameters from postoperative visits were collected. RESULTS: Aqualase is capable of removing cataracts up to nuclear sclerosis 2+ (out of 4) with relative ease. Nuclei graded 2+ or greater were technically more difficult and conversion to ultrasound phacoemulsification was required in one case. Two posterior capsule ruptures occurred: one during nucleus removal (contact with the tip while aspirating without Aqualase) and one unrelated to Aqualase during aspiration of cortex. Of 25 patients seen on the first postoperative day, 22 had a clear cornea. A total of 96% ",
         "country": "英國",
         "ptype": "",
-        "zh": "用於白內障摘除的 Aquaase。",
+        "zh": "用于白内障摘除的 Aquaase。",
         "zh_sum": ""
       },
       {
@@ -6788,7 +6788,7 @@
         "abstract": "PURPOSE: To evaluate the results of phacoemulsification and intraocular lens implantation after deep anterior lamellar keratoplasty (DALK). METHODS: Retrospective, consecutive, noncomparative, single-surgeon series. RESULTS: Sixteen eyes of 16 patients were included (mean age: 51 years). Five eyes had phacoemulsification because of cataract, and 11 eyes for myopic refractive lens exchange. No intraoperative or postoperative complications were noted. Mean spherical equivalent (SE) improved from -8.69 D (SD 3.74) to -0.97 D (SD 1.13). Mean preoperative defocus equivalent (DE) improved from 10.32 D (SD 4.04) to 2.57 D (SD 0.92). Mean preoperative best spectacle-corrected visual acuity improved from 0.48 logMAR (SD 0.60) to 0.13 D (SD 0.005). Mean postoperative uncorrected visual acuity was 0.675 logMAR (SD 0.252). Safety index was 2.33, efficacy index was 0.70, and endothelial cell loss was",
         "country": "英國",
         "ptype": "比較性研究",
-        "zh": "深前板層角膜移植術後超音波乳化術。",
+        "zh": "深前板层角膜移植术后超声乳化术。",
         "zh_sum": ""
       },
       {
@@ -6800,7 +6800,7 @@
         "abstract": "We report a case with bilateral intumescent electric cataracts, outcomes of cataract surgery with a new technique, and a histopathologic study of the anterior capsule followed by a review of the literature on electric cataracts. The patient had bilateral cataract extraction and posterior chamber intraocular lens implantation, achieving a visual acuity of 20/20. Hematoxylin and eosin staining of the anterior capsule revealed significant scar tissue formation consisting of fibroblast proliferation and hyaloid production over the basement membrane of the anterior capsule. Electric injuries can cause bilateral intumescent cataracts; the outcomes after cataract surgery are excellent provided the fundus and optic nerve examinations are normal. Scar formation over the anterior capsule may disturb lens nutrition, leading to cataract formation.",
         "country": "伊朗",
         "ptype": "病例報告",
-        "zh": "雙側電性白內障：臨床病理報告。",
+        "zh": "双侧电性白内障：临床病理报告。",
         "zh_sum": ""
       },
       {
@@ -6812,7 +6812,7 @@
         "abstract": "OBJECTIVE: Reported rates of posterior capsule opacification (PCO) vary widely and are based on various definitions of PCO, varying lengths and intervals of follow-up, and the use of different surgical techniques, intraocular lens (i.o.l.) designs, and methods of IOL implantation. This study was designed to obtain a more precise overall estimate of the incidence of PCO and to explore factors that might influence the rate of PCO development. DESIGN: A meta-analysis. METHODS: Published articles were selected for study based on a computerized MEDLINE search of the literature and a manual search of the bibliographies of relevant articles. Articles meeting selected inclusion criteria were reviewed systematically, and the reported data were abstracted and synthesized using the statistical techniques of meta-analysis. MAIN OUTCOME MEASURE: Pooled estimates of the proportion of eyes developing P",
         "country": "美國",
         "ptype": "統合分析",
-        "zh": "後囊混濁發生率的系統性概述。",
+        "zh": "后囊混浊发生率的系统概述。",
         "zh_sum": ""
       },
       {
@@ -6836,7 +6836,7 @@
         "abstract": "PURPOSE: The Zeiss IOLMaster optical biometry system provides superior prediction of refractive outcome of cataract surgery compared to applanation ultrasound. However, measurement is not always possible in the presence of dense cataract. The purpose of this study was to elucidate the rate of measurement acquisition failure due to cataract and how this varies with morphology and severity. METHODS: A total of 149 subjects were prospectively enrolled and visual acuity, Lens Opacities Classification System III (LOCS III) scores, ultrasonic A-scan and IOLMaster axial lengths were measured. Chi-squared analysis was used to test the null hypothesis that cataract severity has no effect on measurement failure rate. RESULTS: Measurements could not be obtained with the IOLMaster in nine cases for reasons other than cataract. Cataract caused measurement acquisition failure in 22 (15.9%) cases, incl",
         "country": "英國",
         "ptype": "",
-        "zh": "白內障嚴重程度對 IOLMaster 測量採集的影響。",
+        "zh": "白内障严重程度对 IOLMaster 测量采集的影响。",
         "zh_sum": ""
       },
       {
@@ -6848,7 +6848,7 @@
         "abstract": "PURPOSE: To evaluate the safety and efficacy of combined phacoemulsification, intraocular lens implantation, and trabeculectomy with mitomycin C for the management of uveitic complications. DESIGN: Retrospective case-control study. METHODS: We conducted a retrospective review of the records of 23 consecutive eyes with chronic noninfectious uveitis (uveitic group) and 43 nonuveitic eyes (control group) that had received primary phacotrabeculectomy. Mitomycin C was used in all the uveitic eyes. Considering the high preoperative intraocular pressure (IOP) of the uveitic group, nonuveitic eyes that had a preoperative IOP of >or=20 mm Hg or that had been given two or more medications were included in the control group. All patients were followed for at least one year. The main outcome measures were postoperative vision, IOP control, complications, and acute uveitis relapse rates. RESULTS: Vis",
         "country": "韓國",
         "ptype": "",
-        "zh": "葡萄膜炎患者使用絲裂黴素 C 進行白內障小梁切除術。",
+        "zh": "葡萄膜炎患者使用丝裂霉素 C 进行白内障小梁切除术。",
         "zh_sum": ""
       },
       {
@@ -6860,7 +6860,7 @@
         "abstract": "OBJECTIVE: To study the outcomes of phacoemulsification in allogeneic bone marrow transplant (allo-BMT) recipients. DESIGN: Retrospective, noncomparative, interventional case series. METHODS: Retrospective study of 34 eyes of 19 consecutive patients who had visually significant cataracts after allo-BMT and subsequently underwent phacoemulsification. MAIN OUTCOME MEASURES: Best-corrected vision at the last follow-up visit and development of postoperative complications. RESULTS: Surgery was done at a mean interval of 37 months after BMT, and the mean postoperative follow-up was 13 months. Twenty-one eyes (62%) had subnormal Schirmer I scores as a result of graft-versus-host disease (GVHD) involving the lacrimal gland. Of these, 71% (15 eyes) additionally had significant ocular surface epitheliopathy because of conjunctival GVHD. Frequent lubrication (95%), punctal occlusion (76%), topical ",
         "country": "美國",
         "ptype": "",
-        "zh": "同種異體骨髓移植後患者的超音波乳化術。",
+        "zh": "同种异体骨髓移植后患者的超声乳化术。",
         "zh_sum": ""
       },
       {
@@ -6872,7 +6872,7 @@
         "abstract": "To evaluate the role of optic edge design of 2 silicone intraocular lenses (IOLs) in 2 year clinical results. Department of Ophthalmology, University of Vienna, Medical School, Allgemeines Krankenhaus, Austria. In this comparative clinical study, 50 eyes had phacoemulsification and implantation of a high-refractive 3-piece silicone IOL with sharp optic edges (CeeOn model 911F) (n = 25) or a 3-piece silicone lens with rounded optic edges (CeeOn model 920) (n = 25). Biomicroscopic findings, including those of specular microscopic examination of the anterior lens surface, were documented and the results analyzed. After 2 years, a significant between-group difference in posterior capsule opacification (PCO) but not in anterior capsule alterations was observed. Behind all CeeOn 911F sharp-edge IOLs, the capsule remained clear; in 2 of 23 capsules behind the CeeOn 920 rounded-edge, a neodymium",
         "country": "奧地利",
         "ptype": "隨機對照試驗(RCT)",
-        "zh": "兩年結果：矽膠鏡片上的銳利光學邊緣與圓形光學邊緣。",
+        "zh": "两年的结果：硅胶镜片上的锐利光学边缘与圆形光学边缘。",
         "zh_sum": ""
       },
       {
@@ -6884,7 +6884,7 @@
         "abstract": "PURPOSE: To present the technique and outcome of cataract surgery combined with ocular surface reconstruction in patients with severe cicatricial keratoconjunctivitis. SETTING: Department of Ophthalmology, Tokyo Dental College, Chiba, Japan. METHODS: Phacoemulsification with transplantation of a limbal allograft and an amniotic membrane was performed in 4 eyes of 3 patients with cataract and end-stage cicatricial keratoconjunctivitis. The surgical technique and the improvements in visual acuity were reviewed. The follow-up ranged from 13 to 27 months. RESULTS: Phacoemulsification and intraocular lens implantation were performed in all cases without intraoperative complications. In 3 of the 4 eyes, the best corrected visual acuity improved from hand motions to 20/100, hand motions to 20/30, and counting fingers to 20/50. The visual acuity recovered to 20/60 postoperatively in 1 eye in whi",
         "country": "日本",
         "ptype": "",
-        "zh": "白內障手術合併眼表重建治療重症瘢痕性角結膜炎。",
+        "zh": "白内障手术联合眼表重建​​治疗重症瘢痕性角结膜炎。",
         "zh_sum": ""
       },
       {
@@ -6896,7 +6896,7 @@
         "abstract": "BACKGROUND: To study the medium-term success rate of a simple surgical technique for combined operation of cataract and glaucoma. MATERIALS AND METHODS: Of 50 patients with cataract and various types of glaucoma, 55 eyes underwent a combined operation for cataract and glaucoma and were followed up for at least 6.5 months. The phacoemulsification war performed through a scleral tunnel. After implantation of a foldable IOL an \"inverse T\" incision of the tunnel floor was performed to create a valve mechanism closure. RESULTS: In 45 eyes (83%) the intraocular pressure was controlled without medications during the follow-up time. In 10 cases (17%) a new glaucoma medication was introduced postoperatively. Following early postoperative complications were noticed: early intraocular hypertension (20.0%), wound leakage (20.0%), early intraocular hypotension (10.9%), hyphema (19.1%). CONCLUSIONS: N",
         "country": "",
         "ptype": "",
-        "zh": "[無縫線超音波小梁切除術。中期結果]。",
+        "zh": "[无缝线超声小梁切除术。中期結果]。",
         "zh_sum": ""
       },
       {
@@ -6908,7 +6908,7 @@
         "abstract": "PURPOSE: To evaluate the intraoperative difficulties associated with phacoemulsification of white mature cataracts and develop a strategy for consistently achieving continuous curvilinear capsulorhexis (CCC) in these cases. SETTING: Raghudeep Eye Clinic, Iladevi Cataract & IOL Research Centre, Ahmedabad, India. METHODS: This prospective study comprised 60 eyes of 60 patients with senile white mature cataract. Mean follow-up was 7 months. Detailed preoperative and intraoperative notes were made including intraoperative subjective assessment of the intracapsular pressure and cataract hardness. A small capsulorhexis was attempted initially. Endophacoemulsification was performed using the stop, chop, chop, and stuff technique. The capsulorhexis was enlarged before intraocular lens implantation. An initial cut in the capsulorhexis margin was made with a cystotome needle while a spatula suppor",
         "country": "印度",
         "ptype": "",
-        "zh": "白色成熟白內障超音波乳化術。",
+        "zh": "白色成熟白内障超声乳化术。",
         "zh_sum": ""
       },
       {
@@ -6920,7 +6920,7 @@
         "abstract": "This article reviews some of the advances that have taken place in the surgical techniques for difficult cataracts such as rock-hard, white, and posterior polar cataracts. Fashioning a central space, modified chopping maneuvers, and creation of multiple small fragments have enabled the surgeon to consistently achieve a successful outcome. A judicious combination of chop and separation movement in a step-by-step manner reduce the stress of the procedure and make it safer. Raised intracapsular pressure and poor visibility are dealt with through various innovative techniques. Use of high-viscosity sodium hyaluronate and double capsulorhexis allow the surgeon to achieve capsulorhexis with a high success rate. A controlled and gentle approach to phacoemulsification has proven to be the key factor for success in posterior polar cataracts.",
         "country": "印度",
         "ptype": "文獻回顧",
-        "zh": "疑難白內障的手術技術。",
+        "zh": "疑难白内障的手术技术。",
         "zh_sum": ""
       },
       {
@@ -6932,7 +6932,7 @@
         "abstract": "OBJECTIVE: To review the effect of phacoemulsification surgery in eyes with chronic hypotony following trabeculectomy with mitomycin C. DESIGN: Retrospective analysis of all eyes that underwent phacoemulsification surgery for symptomatic cataracts and had a preoperative diagnosis of chronic hypotony (intraocular pressure [IOP] </=6 mm Hg) for at least 6 months following trabeculectomy with mitomycin C. Each case had at least 6 months' follow-up after the phacoemulsification surgery. SETTING: A tertiary care referral center. INTERVENTION: Clear cornea phacoemulsification surgery, with minimal perioperative anti-inflammatory medication and retention of viscoelastic in eyes at case conclusion. MAIN OUTCOME MEASURES: Intraocular pressure, visual acuity, and complications. RESULTS: Nine eyes of 9 patients were identified. Mean preoperative IOP was 4. 2 +/- 1.4 mm Hg; the mean postoperative IO",
         "country": "美國",
         "ptype": "",
-        "zh": "超音波乳化手術對小梁切除術後低眼壓的影響。",
+        "zh": "超声乳化手术对小梁切除术后低眼压的影响。",
         "zh_sum": ""
       },
       {
@@ -6944,7 +6944,7 @@
         "abstract": "The efficacy of combined surgery for the treatment of concurrent glaucoma and cataract has long been under scrutiny. Comparisons between sequential surgery and combined procedures have shown mixed results, and current guidelines have been drawn for the indication of combined surgery. The evolution of combined triple surgery--cataract extraction, intraocular lens implantation, and filtering procedure--has evolved from planned extracapsular cataract extraction to small-incision phacoemulsification. The improvements of phacoemulsification over extracapsular surgery have naturally given rise to improvements in the results of combined procedures; good outcomes in both intraocular pressure control and visual acuity have been reported along with low complication rates. The techniques of combined phacoemulsification-trabeculectomy are under continual development as new sutureless incisions, filt",
         "country": "美國",
         "ptype": "文獻回顧",
-        "zh": "超音波乳化合併小梁切除術的技術與結果。",
+        "zh": "超声乳化联合小梁切除术的技术和结果。",
         "zh_sum": ""
       },
       {
@@ -6956,7 +6956,7 @@
         "abstract": "Cataract is the leading cause of blindness or severe visual handicap worldwide (20 Million people). The majority of cataracts are age-dependent. The only known treatment so far is surgery, which therefore has become the most frequent performed surgery in all industrialized countries. Indication for cataract surgery is when the vision falls below patients requirements. Today's surgical technique is phacoemulsification of the nucleus and implantation of a foldable intraocular lens via a small (< 3 mm) self-sealing incision. The majority of patients undergoes the surgery under topical anaesthesia and as outpatient procedure. Major complication are rare (< 1 %), may however lead to permanent visual disability (< 1 per thousand). New developments are nowadays mainly in the design and additional features of the artificial lens i.e. blueblocker, multifocal and toric lenses.",
         "country": "",
         "ptype": "文獻回顧",
-        "zh": "[白內障-趨勢與新進展]。",
+        "zh": "[白内障-趋势和新进展]。",
         "zh_sum": ""
       },
       {
@@ -6968,7 +6968,7 @@
         "abstract": "OBJECTIVE: To compare phacoemulsification alone versus combined phacotrabeculectomy in medically uncontrolled chronic angle closure glaucoma (CACG) with coexisting cataract. DESIGN: Prospective randomized clinical trial. PARTICIPANTS: Fifty-one medically uncontrolled CACG eyes with coexisting cataract of 51 patients. INTERVENTION: Recruited patients were randomized into group 1 (phacoemulsification alone) or group 2 (combined phacotrabeculectomy with adjunctive mitomycin C). Postoperatively, patients were reviewed every 3 months for 2 years. MAIN OUTCOME MEASURES: Intraocular pressure (IOP) and requirement for topical glaucoma drugs. RESULTS: Twenty-seven CACG eyes were randomized into group 1, and 24 CACG eyes were randomized into group 2. Combined phacotrabeculectomy resulted in lower mean postoperative IOP than phacoemulsification alone at 3 months (14.0 vs. 17.0 mmHg, P = 0.01), 15 m",
         "country": "中國",
         "ptype": "隨機對照試驗(RCT)",
-        "zh": "醫學上超音波乳化吸除術與合併超音波乳化小梁切除術的比較",
+        "zh": "医学上超声乳化吸除术与联合超声乳化小梁切除术的比较",
         "zh_sum": ""
       },
       {
@@ -7213,6 +7213,30 @@
       }
     ],
     "glaucoma": [
+      {
+        "title": "Intraocular Pressure Outcomes and Risk Factors Associated with Failure After Paul Glaucoma Implant.",
+        "journal": "Am J Ophthalmol",
+        "date": "2026",
+        "pmid": "43132250",
+        "summary": "PGI achieved substantial IOP reduction, although success rates were low with stringent IOP targets. Older age and intraoperative MMC use were associated with a lower risk of failure. However, the strong association between MMC use and center precludes definitive conclusions regarding the effect of MMC and warrants further investigation.",
+        "abstract": "PURPOSE: To report intraocular pressure outcomes and identify risk factors associated with Paul Glaucoma Implant (PGI) failure in a real-world, multicenter glaucoma cohort. DESIGN: Multicenter retrospective clinical cohort study. METHODS: Four intraocular pressure (IOP) success criteria were defined: (A) IOP ≤21 mmHg with ≥20% IOP reduction; (B) IOP ≤18 mmHg with ≥20% IOP reduction; (C) IOP ≤15 mmHg with ≥25% IOP reduction; and (D) IOP ≤12 mmHg with ≥30% IOP reduction from baseline, each assessed regardless of medication use (overall success) and without medications (complete success). Failure was defined as not meeting the IOP criterion, or use of systemic acetazolamide, at two consecutive postoperative time points from 3 months after surgery; PGI removal; further IOP-lowering surgery or cyclodestructive procedures; hypotony complications requiring surgery; sight-threatening complicatio",
+        "country": "新加坡",
+        "ptype": "",
+        "zh": "",
+        "zh_sum": ""
+      },
+      {
+        "title": "Altered ocular and periocular MRI contrast enhancement in glaucoma.",
+        "journal": "Eur Radiol Exp",
+        "date": "2026",
+        "pmid": "43130670",
+        "summary": "Delayed MRI contrast enhancement reveals regionally selective abnormalities in glaucoma, with robust anterior chamber and VB effects. Subgroup analyses demonstrated enhancement in eyes with and without pressure decompensation.",
+        "abstract": "OBJECTIVE: We assessed delayed contrast magnetic resonance imaging (MRI) enhancement patterns of ocular and periocular compartments in glaucoma patients compared to healthy controls (HC) and investigated enhancement patterns in relation to pressure decompensation status. MATERIALS AND METHODS: Eighteen patients with confirmed glaucoma and 24 HC were prospectively enrolled and underwent 1.5-T MRI with heavily T2-weighted three-dimensional fluid-attenuated inversion-recovery (FLAIR) before, at 20 min (early), and 2 h (late) after contrast injection. Regions of interest were placed in central and lateral anterior eye chambers, vitreous body (VB), optic nerve sheath (ONS), Meckel's cave (MC), lateral ventricles, and basal cistern. Mann-Whitney U tests with Benjamini-Hochberg false discovery rate correction were used. RESULTS: Late enhancement differed significantly between glaucoma and HC in",
+        "country": "德國",
+        "ptype": "",
+        "zh": "",
+        "zh_sum": ""
+      },
       {
         "title": "Bilateral Neovascular Glaucoma as a Presenting Manifestation of Leukostasis Retinopathy in Chronic-Phase CML.",
         "journal": "Case Rep Ophthalmol Med",
@@ -7678,7 +7702,7 @@
         "abstract": "Age-related eye diseases (AEDs), including cataract, age-related macular degeneration, glaucoma, and diabetic retinopathy, are rising in prevalence with global population aging, imposing significant health and socioeconomic burdens. Current pharmacological and surgical interventions often face limitations in invasiveness, efficacy, and accessibility, underscoring an urgent need for effective, less invasive preventive strategies. Exercise represents a viable, non-invasive and multi-targeted strategy to slow AEDs progression. This review adopts a structure-specific framework to systematically investigate the protective benefits and underlying mechanisms of exercise against AEDs. We summarize human evidence for disease occurrence and progression, and evidence demonstrating how exercise influences four key ocular components directly implicated in AEDs pathogenesis: (1) aqueous humor dynamics",
         "country": "中國",
         "ptype": "文獻回顧",
-        "zh": "",
+        "zh": "與年齡相關的眼部疾病的體力活動和運動：眼部保護機制的結構特異性回顧。",
         "zh_sum": ""
       },
       {
@@ -7690,7 +7714,7 @@
         "abstract": "Background and Objectives: Evidence for fixed-dose netarsudil/latanoprost in pseudophakic bullous keratopathy (PBK) with glaucoma is limited. The fixed-combination design cannot separate the effect of netarsudil from that of latanoprost, nor attribute any effect specifically to Rho-associated coiled-coil kinase (ROCK) inhibition. Materials and Methods: Fifty eyes of 50 participants with grade 1 or 2 PBK and primary open-angle glaucoma were randomized in a single-center, double-masked trial to netarsudil 0.02%/latanoprost 0.005% or preservative-free artificial tears for 12 weeks (25/group). Best-corrected visual acuity (BCVA; primary) and central corneal thickness (CCT; secondary) were analyzed using intention-to-treat mixed-effects models. Registration NCT06960629 preceded first consent; registry discrepancies are disclosed. Results: All participants completed follow-up. One active-arm b",
         "country": "",
         "ptype": "隨機對照試驗(RCT)",
-        "zh": "",
+        "zh": "固定劑量奈達舒地爾/拉坦前列素與人工淚液治療青光眼假性水晶體大皰性角膜病變：一項隨機試驗。",
         "zh_sum": ""
       },
       {
@@ -7714,7 +7738,7 @@
         "abstract": "Pressure-induced stromal keratitis (PISK) is a form of interface fluid syndrome (IFS) caused by high intraocular pressure (IOP), and is an emerging post-keratorefractive lenticule extraction (KLEx) surgery complication which requires careful clinical attention to diagnose and differentiate from diffuse lamellar keratitis (DLK). A literature review of studies documenting PISK after KLEx was performed to provide insight into PISK presentation, diagnosis, and treatment. Data was extracted from five studies including nine eyes (four bilateral) of five patients, of which four were male patients. Four cases were due to steroid-induced PISK and one case detailed PISK secondary to Posner-Schlossman Syndrome (PSS), a type of anterior uveitis. All cases presented with declining visual acuity (VA), elevated IOP, and interface haze upon slit lamp examination (SLE). Generally, authors recommended col",
         "country": "美國",
         "ptype": "文獻回顧",
-        "zh": "角膜屈光微透鏡摘除後壓力誘發的基質性角膜炎：新證據回顧。",
+        "zh": "角膜屈光透鏡摘除後壓力誘發的基質性角膜炎：新證據回顧。",
         "zh_sum": ""
       },
       {
@@ -7727,30 +7751,6 @@
         "country": "瑞士",
         "ptype": "",
         "zh": "XEN45 凝膠支架與 PRESERFLO MicroShunt：瑞士單一中心的兩年實際結果。",
-        "zh_sum": ""
-      },
-      {
-        "title": "Intraocular Pressure-Induced Strain in the Posterior Pole of Glaucomatous Eyes: Finite Element Analysis Using Eye-Specific Geometry.",
-        "journal": "J Clin Med",
-        "date": "2026",
-        "pmid": "43091091",
-        "summary": "Background/Objectives: Intraocular pressure (IOP)-induced strain may vary with posterior pole geometry, but its spatial relationship with glaucomatous damage within individual eyes remains unclear. …",
-        "abstract": "Background/Objectives: Intraocular pressure (IOP)-induced strain may vary with posterior pole geometry, but its spatial relationship with glaucomatous damage within individual eyes remains unclear. We investigated whether regional differences in circumpapillary retinal nerve fiber layer (cpRNFL) thickness are associated with model-derived IOP-induced strain from eye-specific posterior pole geometry. Methods: This retrospective cross-sectional study included 19 glaucomatous eyes with marked superior-inferior temporal cpRNFL asymmetry. Three-dimensional posterior pole models were reconstructed from swept-source optical coherence tomography images after ocular magnification correction. Uniform wall thickness and homogeneous material properties were applied to all models. Finite element analysis was performed at simulated IOPs of 20 and 30 mmHg. The 95th percentile strain (P95) was compared ",
-        "country": "日本",
-        "ptype": "",
-        "zh": "青光眼眼後極眼內壓引起的應變：使用眼睛特定幾何形狀的有限元素分析。",
-        "zh_sum": ""
-      },
-      {
-        "title": "Barriers to Glaucoma Medication Adherence in Taiwanese Patients: A Real-World Clinical Study.",
-        "journal": "J Clin Med",
-        "date": "2026",
-        "pmid": "43091026",
-        "summary": "Background/Objectives: Medication adherence is essential for effective glaucoma management, yet non-adherence remains common and may contribute to disease progression. This study aimed to identify the demographics and clinical factors associated with non-adherence among patients receiving topical glaucoma therapy in Taiwan. …",
-        "abstract": "Background/Objectives: Medication adherence is essential for effective glaucoma management, yet non-adherence remains common and may contribute to disease progression. This study aimed to identify the demographics and clinical factors associated with non-adherence among patients receiving topical glaucoma therapy in Taiwan. Methods: This retrospective, questionnaire-based observational study included 199 patients with glaucoma who had used topical intraocular pressure-lowering medications for at least 1 year at a tertiary referral hospital in Taiwan. Non-adherence was defined as missing treatment on at least 1 day during a typical week. Demographics and clinical variables were compared between adherent and non-adherent patients, and factors associated with non-adherence were evaluated using univariable and multivariable logistic regression analysis. Results: Among the 199 patients, 51 pa",
-        "country": "台灣",
-        "ptype": "",
-        "zh": "台灣患者青光眼藥物依從性的障礙：一項真實世界的臨床研究。",
         "zh_sum": ""
       },
       {
@@ -7786,7 +7786,7 @@
         "abstract": "BACKGROUND: Trabeculectomy provides an excellent reduction of intraocular pressure (IOP) and is the reference technique in the treatment of glaucoma patients. Canaloplasty is a relatively new surgical non-penetrating procedure for restoring the natural outflow pathway of aqueous humour. The aim of canaloplasty is to permanently distend the collapsed Schlemm's canal with the placement of a 360° intracanalicular tension suture. OBJECTIVES: This review article describes the comparison between trabeculectomy and canaloplasty with and without cataract surgery. MATERIAL AND METHODS: Original studies, case reports and reviews are described and the results are discussed. RESULTS: Although canaloplasty may not be as effective in reducing IOP, trabeculectomy can be associated with severe vision-threatening complications however, the combination of canaloplasty with cataract surgery achieves a high",
         "country": "英國",
         "ptype": "比較性研究",
-        "zh": "[小梁切除術與管道成形術]。",
+        "zh": "[小梁切除术与管道成形术]。",
         "zh_sum": ""
       },
       {
@@ -7918,7 +7918,7 @@
         "abstract": "Glaucoma is an irreversible progressive optic neuropathy, for which the major proven treatment is to lower the intraocular pressure (IOP). Five groups of IOP-lowering eye drops have varying mechanisms of action. Some drops, such as β-blockers and α-2 agonists, have potentially serious systemic side effects. Acetazolamide is the only available oral agent; it is effective at lowering IOP, but significant side effects relegate its use usually to refractory glaucoma. Two new eye drops, netarsudil and latanoprostene bunod, have recently been approved by the United States Food and Drug Administration. Both have novel IOP-lowering mechanisms and target the conventional aqueous outflow system. Selective laser trabeculoplasty is a gentle treatment that enhances conventional aqueous outflow. It may be used as an initial treatment, as a substitute for eye drops, or to delay glaucoma drainage surger",
         "country": "",
         "ptype": "文獻回顧",
-        "zh": "目前青光眼的治療。",
+        "zh": "目前青光眼的治疗。",
         "zh_sum": ""
       },
       {
@@ -8222,18 +8222,6 @@
         "zh_sum": ""
       },
       {
-        "title": "Phacotrabeculectomy study.",
-        "journal": "J Cataract Refract Surg",
-        "date": "2007",
-        "pmid": "17276244",
-        "summary": "",
-        "abstract": "",
-        "country": "",
-        "ptype": "",
-        "zh": "超音波乳化小梁切除術研究。",
-        "zh_sum": ""
-      },
-      {
         "title": "Selective laser trabeculoplasty.",
         "journal": "Surv Ophthalmol",
         "date": "2007",
@@ -8534,6 +8522,18 @@
         "zh_sum": ""
       },
       {
+        "title": "The tube versus trabeculectomy study: why its findings may not change clinical practice?",
+        "journal": "Am J Ophthalmol",
+        "date": "2011",
+        "pmid": "21501703",
+        "summary": "",
+        "abstract": "",
+        "country": "",
+        "ptype": "比較性研究",
+        "zh": "管狀切除術與小梁切除術研究：為什麼其研究結果可能不會改變臨床實務？",
+        "zh_sum": ""
+      },
+      {
         "title": "Optical coherence tomography",
         "journal": "Science (New York, N.Y.)",
         "date": "1991-11-01",
@@ -8650,7 +8650,7 @@
         "abstract": "Objective To provide the results of the Early Manifest Glaucoma Trial, which compared the effect of immediately lowering the intraocular pressure (IOP), vs no treatment or later treatment, on the progression of newly detected open-angle glaucoma. Design Randomized clinical trial. Participants Two hundred fifty-five patients aged 50 to 80 years (median, 68 years) with early glaucoma, visual field defects (median mean deviation, -4 dB), and a median IOP of 20 mm Hg, mainly identified through a population screening. Patients with an IOP greater than 30 mm Hg or advanced visual field loss were ineligible. Interventions Patients were randomized to either laser trabeculoplasty plus topical betaxolol hydrochloride (n = 129) or no initial treatment (n = 126). Study visits included Humphrey Full Threshold 30-2 visual field tests and tonometry every 3 months, and optic disc photography every 6 mon",
         "country": "瑞典",
         "ptype": "隨機對照試驗(RCT)",
-        "zh": "降低眼壓和青光眼進展：重新",
+        "zh": "還原性",
         "zh_sum": ""
       }
     ],
@@ -9748,18 +9748,6 @@
         "zh_sum": ""
       },
       {
-        "title": "Emerging therapies for the treatment of wet age-related macular degeneration--VEGF Trap-Eye.",
-        "journal": "Klin Oczna",
-        "date": "2011",
-        "pmid": "22384659",
-        "summary": "Age-related macular degeneration (AMD) is the leading cause of blindness in the industrialized world. The most severe form of this disease is exudative AMD. It accounts for 10% of cases of AMD and is responsible for approximately 90% cases of severe vision loss due to AMD. …",
-        "abstract": "Age-related macular degeneration (AMD) is the leading cause of blindness in the industrialized world. The most severe form of this disease is exudative AMD. It accounts for 10% of cases of AMD and is responsible for approximately 90% cases of severe vision loss due to AMD. Anti-vascular endothelial growth factor (VEGF) therapy changed the standard-of-care for this blinding disease. This article presents one promising new drug for the treatment of exudative AMD--VEGF Trap-Eye.",
-        "country": "波蘭",
-        "ptype": "文獻回顧",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
         "title": "Review of ranibizumab trials for neovascular age-related macular degeneration.",
         "journal": "Semin Ophthalmol",
         "date": "2011",
@@ -9923,6 +9911,18 @@
         "summary": "VEGF Trap-Eye is a novel anti-VEGF therapy, with Phase I and II trial data indicating safety, tolerability and efficacy for the treatment of neovascular AMD. Two Phase III clinical trials (VIEW-1 and VIEW-2) comparing VEGF Trap-Eye to ranibizumab are currently continuing and will provide vital insight into the clinical applicability of th …",
         "abstract": "BACKGROUND: Age-related macular degeneration (AMD) affects > 14 million individuals worldwide. Although 90% of patients with AMD have the dry form, neovascular AMD accounts for the vast majority of patients who develop legal blindness. Until recently, few treatment options existed for treatment of neovascular AMD. The advent of anti-VEGF therapy has significantly improved the safe and effective treatment of neovascular AMD. In addition to two anti-VEGF drugs currently in widespread use, ranibizumab and bevacizumab, a number of medications that interrupt angiogenesis are currently under investigation. One promising new drug is aflibercept (VEGF Trap-Eye), a fusion protein that blocks all isoforms of VEGF-A and placental growth factors-1 and -2. OBJECTIVE: To review the current literature and clinical trial data regarding VEGF Trap-Eye for the treatment of neovascular AMD. METHODS: Literat",
         "country": "美國",
+        "ptype": "比較性研究",
+        "zh": "",
+        "zh_sum": ""
+      },
+      {
+        "title": "[Retinal vein occlusion: anti-VEGF treatments].",
+        "journal": "J Fr Ophtalmol",
+        "date": "2009",
+        "pmid": "19879018",
+        "summary": "To date, there is no consistently effective proven therapy for patients with macular edema resulting from central retinal vein occlusion. Grid laser treatment only showed visual acuity benefit in branch retinal vein occlusion. …",
+        "abstract": "To date, there is no consistently effective proven therapy for patients with macular edema resulting from central retinal vein occlusion. Grid laser treatment only showed visual acuity benefit in branch retinal vein occlusion. Other treatment like intravitreal triamcinolone acetonide demonstrated transient inconsistent benefit with potential complications. As retinal vein occlusion is associated with increased levels of Vascular Endothelial Growth Factor (VEGF), anti-VEGF therapy was proposed to be a promising strategy for retinal vein occlusion. We reviewed the current literature on this topic: case reports, non controlled and non randomized trials. Short term results are encouraging with visual acuity benefit associated with reduction of retinal central thickness but multiple injections seems to be necessary to achieve visual stabilization. Further randomized and controlled clinical tr",
+        "country": "法國",
         "ptype": "比較性研究",
         "zh": "",
         "zh_sum": ""
@@ -10097,6 +10097,18 @@
       }
     ],
     "dryeye": [
+      {
+        "title": "TFOS Ambassador Summit: Unmet needs and future scientific and clinical solutions for ocular surface diseases in Latin America.",
+        "journal": "Am J Ophthalmol",
+        "date": "2026",
+        "pmid": "43132254",
+        "summary": "Across Latin America, ocular surface disease (OSD), particularly dry eye disease, is an increasingly important public health concern driven by population aging, expanding digital device use, environmental exposures, chronic systemic diseases, and socioeconomic disparities. …",
+        "abstract": "Across Latin America, ocular surface disease (OSD), particularly dry eye disease, is an increasingly important public health concern driven by population aging, expanding digital device use, environmental exposures, chronic systemic diseases, and socioeconomic disparities. The region's diverse geography, including high-altitude environments, tropical and arid climates, urban pollution, intense ultraviolet radiation, and variable humidity, creates unique risk factors that influence the prevalence and severity of OSDs. Rapid urbanization and lifestyle changes have further contributed to increasing rates of dry eye disease, meibomian gland dysfunction, allergic ocular disease, and other chronic inflammatory ocular surface conditions. Despite advances in understanding OSD pathophysiology and management, substantial unmet needs remain, including limited epidemiologic data, unequal access to s",
+        "country": "巴西",
+        "ptype": "",
+        "zh": "",
+        "zh_sum": ""
+      },
       {
         "title": "Optimizing Dry Eye Management: An Expert Consensus on the Use of Sodium Hyaluronate at Different Concentrations.",
         "journal": "Cureus",
@@ -10278,7 +10290,7 @@
         "zh_sum": ""
       },
       {
-        "title": "Advances in AI, Organoids, and Bioprinting: Alternatives to Animal Testing in Ophthalmology.",
+        "title": "Advances in AI, organoids, and bioprinting: Alternatives to animal testing in ophthalmology.",
         "journal": "Exp Eye Res",
         "date": "2026",
         "pmid": "43103460",
@@ -10621,18 +10633,6 @@
         "summary": "Chronic ocular graft-versus-host disease is a frequent and potentially sight-threatening complication of allogeneic hematopoietic stem cell transplantation. Dry eye is a major manifestation within a broader disorder involving lacrimal and meibomian glands, conjunctiva, corneal epithelium, and sensory nerves. …",
         "abstract": "Chronic ocular graft-versus-host disease is a frequent and potentially sight-threatening complication of allogeneic hematopoietic stem cell transplantation. Dry eye is a major manifestation within a broader disorder involving lacrimal and meibomian glands, conjunctiva, corneal epithelium, and sensory nerves. This narrative review examines clinical assessment, tissue injury, and treatment, with particular attention to recent experimental and translational studies. Human ocular evidence is distinguished from systemic chronic graft-versus-host disease outcomes, findings in other dry-eye populations, and preclinical observations. Single-cell profiling and experimental studies implicate altered epithelial-immune interactions, regulated cell death, oxidative stress, and fibrotic remodeling. Their relevance to treatment selection in patients remains to be established. Clinical care combines tea",
         "country": "中國",
-        "ptype": "文獻回顧",
-        "zh": "",
-        "zh_sum": ""
-      },
-      {
-        "title": "Nanogel biomaterials for ocular applications.",
-        "journal": "J Nanobiotechnology",
-        "date": "2026",
-        "pmid": "43053094",
-        "summary": "Ocular drug delivery remains a significant challenge due to multiple anatomical and physiological barriers that limit drug penetration, retention, and bioavailability. Although various nanocarrier systems, including nanoparticles, liposomes, and hydrogels, have been developed to address these limitations, they often suffer from rapid prec …",
-        "abstract": "Ocular drug delivery remains a significant challenge due to multiple anatomical and physiological barriers that limit drug penetration, retention, and bioavailability. Although various nanocarrier systems, including nanoparticles, liposomes, and hydrogels, have been developed to address these limitations, they often suffer from rapid precorneal clearance, insufficient tissue compatibility, and limited control over drug release. Nanogels are nanoscale crosslinked polymer networks that combine hydrogel-like hydration and biocompatibility with nanoparticle-like transport properties, enabling tunable drug loading, release, and stimuli-responsive behavior. Importantly, these capabilities are fundamentally governed by the internal network architecture of nanogels, where parameters such as crosslinking density, mesh size, and surface functionality directly regulate transport behavior and biolog",
-        "country": "台灣",
         "ptype": "文獻回顧",
         "zh": "",
         "zh_sum": ""
@@ -11078,7 +11078,7 @@
         "abstract": "LEARNING OBJECTIVES: After studying this article, the participant should be able to: 1. Identify pertinent findings in the preoperative evaluation of the blepharoplasty patient that could affect operative management. 2. Describe different techniques of upper and lower lid blepharoplasty. 3. Describe ancillary procedures that could blend the lower eyelid-cheek junction and optimize the aesthetic result of blepharoplasty surgery. 4. Identify common postoperative complications and describe their treatment. SUMMARY: Blepharoplasty plays a vital role in facial rejuvenation, with direct aesthetic connection to the brow and the cheek. Upper and lower eyelid blepharoplasty may be indicated for the presence of excess skin and/or orbital fat. Preoperative evaluation should include a thorough medical and ophthalmic history, along with a vision examination. Symptoms of preexisting dry eye should be ",
         "country": "",
         "ptype": "文獻回顧",
-        "zh": "MOC-PSSM CME 文章：眼瞼成形術。",
+        "zh": "MOC-PSSM CME 文章：眼睑成形术。",
         "zh_sum": ""
       },
       {
@@ -11102,7 +11102,7 @@
         "abstract": "OBJECTIVE: To compare the efficacy and safety of cyclosporin A ([CsA] 0.05% and 0.1% ophthalmic emulsions) to vehicle in patients with moderate to severe dry eye disease. DESIGN: Multicenter, randomized, double-masked, parallel-group, 6-month, vehicle-controlled. PARTICIPANTS: A total of 877 patients with defined moderate to severe dry eye disease (292 to 293 in each treatment group). METHODS: Two identical clinical trials; patients were treated twice daily with either CsA, 0.05% or 0.1%, or vehicle. The results of these two trials were combined for analysis. EFFICACY: corneal and interpalpebral dye staining, Schirmer tear test (with and without anesthesia), tear break-up time, Ocular Surface Disease Index (OSDI), facial expression, patient subjective rating scale, symptoms of dry eye, investigator's evaluation of global response to treatment, treatment success, and daily use of artifici",
         "country": "美國",
         "ptype": "隨機對照試驗(RCT)",
-        "zh": "兩項關於環孢素眼用乳劑治療中度至重度乾眼症的功效和安全性的多中心、隨機研究。 CsA 第三階段研究組。",
+        "zh": "兩項關於環孢素眼用乳劑治療中度至重度乾眼症的功效和安全性的多中心、隨機研究。 CsA 第三阶段研究组。",
         "zh_sum": ""
       },
       {
@@ -11126,7 +11126,7 @@
         "abstract": "BACKGROUND: The two most important characteristics of the natural tear are its chemophysical properties and the continuity of its delivery. The chemical characteristics of tears are very difficult to reproduce since they contain more than 200 different components. In severe dry eyes - due to their relative short residence - manual application of artificial tears from small bottles to the eye has to be performed every 5-10 min, while at night no lubrication at all is provided. Previously, for continuous lubrication of the ocular surface, dacryoreservoirs attached to spectacles or placed in pockets of the patient's clothes were used, but were often complicated by infection. A new option is the implantable pump dacryoreservoir. MATERIAL AND METHODS: In 21 patients with a Schirmer test without anaesthesia of <2mm in 5 min, a Medtronic 60-ml reservoir was implanted into a pocket under the sub",
         "country": "西班牙",
         "ptype": "文獻回顧",
-        "zh": "機械泵淚液儲存器。",
+        "zh": "机械泵泪液储存器。",
         "zh_sum": ""
       },
       {
@@ -11138,7 +11138,7 @@
         "abstract": "The past two decades have witnessed remarkable progress in limbal stem cell transplantation. In addition to harvesting stem cells from a cadaver or a live related donor, it is now possible to cultivate limbal stem cells in vitro and then transplant them onto the recipient bed. A clear understanding of the basic disease pathology and a correct assessment of the extent of stem cell deficiency are essential. A holistic approach towards management of limbal stem cell deficiency is needed. This also includes management of the underlying systemic disease, ocular adnexal pathology and dry eye. Conjunctival limbal autografts from the healthy contralateral eye are performed for unilateral cases. In bilateral cases, tissue may be harvested from a cadaver or a living related donor; prolonged immunosuppression is needed to avoid allograft rejection in such cases. This review describes the surgical t",
         "country": "印度",
         "ptype": "文獻回顧",
-        "zh": "角膜緣幹細胞移植。",
+        "zh": "角膜缘干细胞移植。",
         "zh_sum": ""
       },
       {
@@ -11150,7 +11150,7 @@
         "abstract": "PURPOSE: To present evidence establishing the relationship between inflammation and dry eye and supporting the use of antiinflammatory therapy for dry eye. DESIGN: Analysis of literature. METHODS: Research studies that evaluated inflammation in dry eye pathogenesis and clinical trials of antiinflammatory therapies for dry eye were reviewed. RESULTS: There is increasing evidence that decreased tear secretion, decreased tear turnover, and desiccation promote inflammation on the ocular surface. An increase in soluble mediators (cytokines and proteases) in the tear fluid, adhesion molecule expression by the conjunctival epithelium, and T-cell infiltration of the conjunctiva have been observed in dry eye patients. This inflammation appears to have a role in the pathogenesis of the ocular surface epithelial disease, termed keratoconjunctivitis sicca (KCS), that develops in dry eye. Clinical im",
         "country": "美國",
         "ptype": "文獻回顧",
-        "zh": "乾眼症的抗發炎治療。",
+        "zh": "干眼症的抗炎治疗。",
         "zh_sum": ""
       },
       {
@@ -11162,7 +11162,7 @@
         "abstract": "The management of dry eye disease (DED) encompasses both pharmacologic and nonpharmacologic approaches, including avoidance of exacerbating factors, eyelid hygiene, tear supplementation, tear retention, tear stimulation, and anti-inflammatory agents. Artificial tears are the mainstay of DED therapy but, although they improve symptoms and objective findings, there is no evidence that they can resolve the underlying inflammation in DED. Topical corticosteroids are effective anti-inflammatory agents, but are not recommended for long-term use because of their adverse-effect profiles. Topical cyclosporine--currently the only pharmacologic treatment approved by the US Food and Drug Administration specifically for DED--is safe for long-term use and is disease-modifying rather than merely palliative. Treatment selection is guided primarily by DED severity. Recently published guidelines propose a",
         "country": "美國",
         "ptype": "文獻回顧",
-        "zh": "乾眼症的治療。",
+        "zh": "干眼病的治疗。",
         "zh_sum": ""
       },
       {
@@ -11174,7 +11174,7 @@
         "abstract": "The most widely used therapy for dry eye disease is tear replacement by topical artificial tears. Punctal occlusion to prevent the drainage of natural or artificial tears is the most common non-pharmacological treatment. These and other traditional therapies for dry eye disease are only palliative, however, as they replace or conserve the tears without necessarily correcting the underlying disease process. As our understanding of the pathology of dry eye disease improves, new treatment strategies are being developed. Topical anti-inflammatory and immunomodulatory agents, such as cyclosporin A, are under investigation in the treatment of dry eye, as it is anticipated that they will correct the vicious cycle of inflammation and cell damage on the ocular surface and lacrimal glands.",
         "country": "西班牙",
         "ptype": "文獻回顧",
-        "zh": "乾眼症的治療。",
+        "zh": "干眼症的治疗。",
         "zh_sum": ""
       },
       {
@@ -11186,7 +11186,7 @@
         "abstract": "INTRODUCTION: based on data from the largest studies of dry eye to date - the Women's Health Study (WHS) and the Physicians' Health Study (PHS) - and other studies, it has been estimated that about 3.23 million women and 1.68 million men, for a total of 4.91 million Americans aged ≥ 50 years, have dry eye. Tens of millions more have less severe symptoms and probably a more episodic manifestation of the disease that is notable only during contact with some adverse contributing factor(s), such as low humidity or contact lens wear. Dry eye disease is a common yet frequently under-recognized public health problem whose etiology and management challenge clinicians and researchers involved in this field. AREAS COVERED: advances in the understanding of the disease have been made over the past 10 years in areas of epidemiology, pathogenesis, clinical manifestation, and possible therapy. Historic",
         "country": "日本",
         "ptype": "文獻回顧",
-        "zh": "乾眼症的藥物治療。",
+        "zh": "干眼症的药物治疗。",
         "zh_sum": ""
       },
       {
@@ -11198,7 +11198,7 @@
         "abstract": "Autologous serum has been used to treat dry eye syndrome for many years. It contains several growth factors, vitamins, fibronectin and other components that have been considered important for corneal and conjunctival integrity. Serum eye drops are usually prepared as an unpreserved blood solution. The serum is by nature well tolerated and its biochemical properties are somewhat similar to natural tears. Autologous serum eye drops have been reported to be effective for the treatment of severe dry eye-related ocular surface disorders (Sjögren's syndrome), and also other entities such as superior limbic keratoconjunctivitis, graft-versus-host disease, Stevens-Johnson syndrome, ocular cicatricial pemphigoid, recurrent or persistent corneal erosions, neurotrophic keratopathy, Mooren's ulcer, aniridic keratopathy, filtering blebs after trabeculectomy, and post-keratorefractive surgery. The pur",
         "country": "美國",
         "ptype": "文獻回顧",
-        "zh": "用於眼表疾病的自體血清。",
+        "zh": "用于眼表疾病的自体血清。",
         "zh_sum": ""
       },
       {
@@ -11210,7 +11210,7 @@
         "abstract": "Dry eye is one of the most common complications after laser-assisted in situ keratomileusis (LASIK). The clinical signs of post-LASIK dry eye include positive vital staining of ocular surface, decreased tear film breakup time and Schirmer test, reduced corneal sensitivity, and decreased functional visual acuity. The symptoms and signs last at least 1 month after LASIK. Although the mechanisms for developing post-LASIK dry eye are not completely understood, loss of corneal innervation by flap-making may affect the reflex loops of the corneal-lacrimal gland, corneal-blinking, and blinking-meibomian gland, and blinking-meibomian gland, resulting in decreased aqueous and lipid tear secretion and mucin expression. As LASIK enhancement by flap-lifting induces less dry eye symptoms and signs than first surgery, it is suggested that other factors rather than loss of neurotrophic effect may be in",
         "country": "日本",
         "ptype": "文獻回顧",
-        "zh": "LASIK 和乾眼症。",
+        "zh": "LASIK 和干眼症。",
         "zh_sum": ""
       },
       {
@@ -11222,7 +11222,7 @@
         "abstract": "BACKGROUND: Blepharitis, an inflammatory condition associated with itchiness, redness, flaking, and crusting of the eyelids, is a common eye condition that affects both children and adults. It is common in all ethnic groups and across all ages. Although infrequent, blepharitis can lead to permanent alterations to the eyelid margin or vision loss from superficial keratopathy (abnormality of the cornea), corneal neovascularization, and ulceration. Most importantly, blepharitis frequently causes significant ocular symptoms such as burning sensation, irritation, tearing, and red eyes as well as visual problems such as photophobia and blurred vision. The exact etiopathogenesis is unknown, but suspected to be multifactorial, including chronic low-grade infections of the ocular surface with bacteria, infestations with certain parasites such as demodex, and inflammatory skin conditions such as a",
         "country": "美國",
         "ptype": "統合分析",
-        "zh": "慢性瞼緣炎的干預措施。",
+        "zh": "慢性睑缘炎的干预措施。",
         "zh_sum": ""
       },
       {
@@ -11258,7 +11258,7 @@
         "abstract": "PURPOSE OF REVIEW: To describe the changes of the ocular surface following chronic use of eye drop therapies. The possible pathogenetic mechanisms responsible for specific signs and symptoms are described and discussed. RECENT FINDINGS: Topical treatments for ocular diseases may trigger an inflammatory response in predisposed patients, with local activation of immune cells and ocular surface damage. The resulting clinical picture may vary substantially, from mild to severe, sharing a red eye as a hallmark presentation. Recent in-vitro, in-vivo, and clinical data suggest that these detrimental effects are not solely related to eye drop preservatives and may be caused by the medication itself, especially for patients with preexisting ocular diseases. However, no specific tests are currently available to make a clear cut diagnosis between what is caused by the disease and what is the effect",
         "country": "義大利",
         "ptype": "文獻回顧",
-        "zh": "眼用化合物對眼表造成的損傷。",
+        "zh": "眼用化合物对眼表造成的损伤。",
         "zh_sum": ""
       },
       {
@@ -11294,7 +11294,7 @@
         "abstract": "",
         "country": "",
         "ptype": "",
-        "zh": "CF101用於乾眼症。",
+        "zh": "CF101用于干眼症。",
         "zh_sum": ""
       },
       {
